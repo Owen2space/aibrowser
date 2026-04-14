@@ -1,0 +1,59 @@
+# Build directories
+cef-browser/build/
+cef-browser/resources/luna-react-ui/dist/
+cef-browser/resources/luna-react-ui/node_modules/
+
+# Cache and temporary files
+*.cache
+*.tmp
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CEF binaries and large files (these should be downloaded separately)
+*.dll
+*.exe
+*.pdb
+*.lib
+*.pak
+*.bin
+*.dat
+
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+
+# Compiled Static libraries
+*.a
+
+# Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
